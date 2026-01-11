@@ -1,11 +1,13 @@
-特別感謝 percy_verence 提供 UE5 頭髮渲染工作流程，以及 WWE、InZOI 同 Moonglasses modding 社群嘅貢獻同熱情款待。
+特別感謝 percy_verence 提供 UE5 頭髮渲染工作流程，以及  Moonglasses, InZOI, CursedForge, Hogwarts Legacy , WWE 同 Moonglasses modding 社群嘅貢獻同熱情款待。
+
 🚧 附加元件狀態更新 🚧
 🔒 私人測試階段：
 呢個附加元件目前處於私人測試階段，同已知頭髮 modder 一齊進行品質保證審查同優化。
 🧪 品質保證進行中：
 我哋確保頂級性能先公開發佈。留意最新消息！
 🚧 附加元件狀態更新 🚧
-[POMHair 預覽](https://img.youtube.com/vi/mSBCoAbjg8s/0.jpg)
+
+[POMHair](https://img.youtube.com/vi/mSBCoAbjg8s/0.jpg)
 附加元件介紹
 PomHair 係一個 Blender 附加元件，用嚟將頂點顏色值應用到網格物件上，專門為創作或修改受 Baldur's Gate 3 (BG3) 風格啟發嘅頭髮卡效果而設計。它喺編輯模式下操作選定嘅面或單一 UV 島，並為 RGB 通道創建頂點顏色繪畫，用嚟控制灰化（紅）、厚度（綠）同高光（藍）。
 呢個附加元件提供幾種模式嚟生成頭髮卡頂點顏色，包括漸變混合、底面效果、高光，同埋隨機化模板式變化。另外，它包括工具嚟循環應用指定目錄中名為 "scalp" 嘅網格紋理。
