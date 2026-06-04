@@ -48,10 +48,10 @@ Paints vertex colors onto selected hair card faces. The colors are stored in a c
 | Mode | Description |
 |------|-------------|
 | **Linear Gradient** | Paints a gradient along a chosen world axis (X, Y, or Z). |
-| **UV Root to Tip Gradient** | Paints a gradient based on the UV V coordinate — root at the bottom, tip at the top. Most common mode for hair cards. |
-| **Underside Thickness** | Paints based on how much a vertex normal faces downward. Adds thickness to the underside of hair. |
-| **Strand Highlights** | Paints based on how much a vertex normal faces sideways. Great for edge highlights along strands. |
-| **PomCluster Variations** | Randomizes vertex color per connected island of faces, giving each hair card a unique color — mimics the dynamic look of in-game BG3 hair. Recommended to apply this first before targeting specific areas. |
+| **UV Root to Tip Gradient** | Paints Color gradient based on the UV V coordinate — root at the bottom, tip at the top. |
+| **Underside Thickness** | Paints Green based on how much a selection autodetect is still in progress, set faces downward if you want to tag , then reset back once painted.|
+| **Strand Highlights** | Paints Blue based on how much a selection auto detect is still progress|. |
+| **PomCluster Variations** | Randomizes vertex color per connected island of faces, giving each hair card a unique color — mimics the dynamic look of in-game BG3 hair. Recommended to apply this first before targeting specific areas. | No prestaging required
 
 ### Effect Channels
 
